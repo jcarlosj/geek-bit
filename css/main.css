@@ -16,10 +16,13 @@ html {
 
 html,
 body {
+    height: 100%;
     margin: 0;
 }
 
 body {
+    display: flex;
+    flex-direction: column;
     font-size: 1.6rem;
 }
 
@@ -41,6 +44,10 @@ body {
 
 /** Header */
 /** Main */
+.main {
+    flex: 1;    /** flex: 1 0 auto; */
+}
+
 /** Aside */
 /** Footer */
 
